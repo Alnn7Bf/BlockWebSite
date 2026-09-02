@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlockWebsite</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+
+        .container {
+            width: 320px;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 1.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        .status {
+            margin-bottom: 14px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #cbd5e1;
+        }
+
+        .site-list {
+            display: grid;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .site-card {
+            padding: 10px 12px;
+            border-radius: 12px;
+            background: rgba(30, 41, 59, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+        }
+
+        .site-card strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        .site-card span {
+            font-size: 0.82rem;
+            color: #94a3b8;
+        }
+
+        .action-button {
+            width: 100%;
+            border: 0;
+            border-radius: 9999px;
+            padding: 10px 14px;
+            font-size: 0.95rem;
+            cursor: pointer;
+            background: #2563eb;
+            color: white;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.28);
+        }
+
+        .action-button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .hint {
+            margin-top: 10px;
+            font-size: 0.82rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BlockWebsite</h1>
+        <div id="status" class="status">Cargando sesión...</div>
+        <div id="active-sites" class="site-list"></div>
+        <button id="open-app" class="action-button">Abrir app</button>
+        <p class="hint">La extensión usa la sesión activa de la app para mostrar los sitios bloqueados.</p>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

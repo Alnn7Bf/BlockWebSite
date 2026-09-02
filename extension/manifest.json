@@ -14,5 +14,8 @@
     "background": {
         "service_worker": "background.js"
     },
-    "action": "popup.html"
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "BlockWebsite"
+    }
 }
